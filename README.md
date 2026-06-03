@@ -21,7 +21,7 @@ https://dns.alidns.com/dns-query
 https://dns.google/dns-query
 ```
 
-**`list.txt`** — domain names, one per line:
+**`domain.txt`** — domain names, one per line:
 
 ```
 example.com  
